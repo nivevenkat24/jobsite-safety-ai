@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.streamlit/secrets.toml
+test.ny
+linkedin_post.md
+DEPLOYMENT.md
+
+# Exclude large training/validation datasets
+css-data/train/
+css-data/valid/
+source_files/
+
+# Note: Model file will be handled separately with Git LFS or external hosting
